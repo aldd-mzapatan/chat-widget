@@ -1,6 +1,6 @@
 {
   "name": "chat-bubble",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Widget de chat flotante e integrable con n8n via webhook",
   "main": "src/chat-bubble.js",
   "scripts": {
