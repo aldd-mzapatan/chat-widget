@@ -141,7 +141,7 @@ const ICONS = {
 
 // Declarar configuración predeterminada del sistema
 // Velocidad de reproducción de los videos del avatar
-const AVATAR_VIDEO_RATE = 1.5;
+const AVATAR_VIDEO_RATE = 0.75;
 
 const DEFAULT_CONFIG = {
   webhook: {
